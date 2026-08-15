@@ -1,0 +1,562 @@
+/* =========================
+   GENERAL
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background: #ffffff;
+    color: #111111;
+}
+
+section {
+    scroll-margin-top: 70px;
+}
+
+.section-padding {
+    padding: 100px 0;
+}
+
+.section-label {
+    color: #efa07b;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 55px;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+h2 span {
+    color: #efa07b;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 18px 0;
+    transition: 0.3s;
+}
+
+.navbar-brand {
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #111;
+}
+
+.navbar-brand span {
+    color: #efa07b;
+}
+
+.nav-link {
+    color: #111 !important;
+    font-size: 14px;
+    font-weight: 600;
+    margin-left: 25px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #efa07b !important;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: 100vh;
+
+    background:
+        url("https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=2000&q=85")
+        center/cover no-repeat;
+
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    color: white;
+    padding-top: 80px;
+}
+
+.small-title {
+    letter-spacing: 5px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #efa07b;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(55px, 8vw, 105px);
+    line-height: 0.95;
+    margin-bottom: 30px;
+}
+
+.hero h1 span {
+    color: #efa07b;
+}
+
+.hero-text {
+    max-width: 520px;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.main-btn {
+    background: #efa07b;
+    color: white;
+    border: none;
+    border-radius: 0;
+    padding: 15px 28px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background: white;
+    color: #111;
+    transform: translateY(-3px);
+}
+
+
+/* =========================
+   ABOUT
+========================= */
+
+.about {
+    background: #f8f7f5;
+}
+
+.about-image {
+    overflow: hidden;
+}
+
+.about-image img {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+    transition: 0.6s;
+}
+
+.about-image:hover img {
+    transform: scale(1.04);
+}
+
+.about-text {
+    color: #666;
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+.stats {
+    display: flex;
+    gap: 45px;
+    margin-top: 35px;
+}
+
+.stats h3 {
+    font-size: 30px;
+    margin-bottom: 3px;
+}
+
+.stats p {
+    color: #777;
+    font-size: 13px;
+}
+
+
+/* =========================
+   PORTFOLIO
+========================= */
+
+.portfolio {
+    background: #fff;
+}
+
+.section-heading {
+    margin-bottom: 70px;
+}
+
+.section-heading > p:last-child {
+    color: #777;
+}
+
+.category {
+    margin-bottom: 90px;
+}
+
+.category h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.portfolio-img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.portfolio-img:hover {
+    transform: scale(1.02);
+    filter: brightness(0.85);
+}
+
+
+/* =========================
+   PRICING
+========================= */
+
+.pricing {
+    background: #f8f7f5;
+}
+
+.price-card {
+    background: white;
+    padding: 45px 35px;
+    position: relative;
+    height: 100%;
+    border: 1px solid #eeeeee;
+    transition: 0.4s;
+}
+
+.price-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+}
+
+.price-card.popular {
+    border: 2px solid #efa07b;
+}
+
+.popular-tag {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: #efa07b;
+    color: white;
+    padding: 8px 15px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.package {
+    color: #efa07b;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.price-card h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 35px;
+}
+
+.price {
+    font-size: 38px;
+    font-weight: 800;
+    margin: 20px 0;
+}
+
+.price-card > p:not(.package) {
+    color: #777;
+    font-size: 14px;
+}
+
+.price-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 30px 0;
+}
+
+.price-card li {
+    margin-bottom: 14px;
+    color: #555;
+    font-size: 14px;
+}
+
+.price-card li i {
+    color: #efa07b;
+    margin-right: 8px;
+}
+
+.price-btn {
+    display: block;
+    text-align: center;
+    border: 1px solid #111;
+    padding: 13px;
+    color: #111;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.price-btn:hover {
+    background: #111;
+    color: white;
+}
+
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact {
+    background: #111;
+    color: white;
+}
+
+.contact h2 {
+    color: white;
+}
+
+.contact-text {
+    color: #aaa;
+    line-height: 1.8;
+    max-width: 450px;
+}
+
+.contact-info {
+    margin-top: 35px;
+}
+
+.contact-info p {
+    color: #ccc;
+    margin-bottom: 18px;
+}
+
+.contact-info i {
+    color: #efa07b;
+    margin-right: 12px;
+}
+
+.contact-form {
+    background: #1a1a1a;
+    padding: 40px;
+}
+
+.contact-form label {
+    font-size: 13px;
+    margin-bottom: 8px;
+    color: #ccc;
+}
+
+.form-control,
+.form-select {
+    border-radius: 0;
+    background: #111;
+    border: 1px solid #333;
+    color: white;
+    padding: 13px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background: #111;
+    color: white;
+    border-color: #efa07b;
+    box-shadow: none;
+}
+
+.form-control::placeholder {
+    color: #777;
+}
+
+.submit-btn {
+    background: #efa07b;
+    border: none;
+    color: white;
+    padding: 14px 25px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: white;
+    color: #111;
+}
+
+
+/* =========================
+   THANK YOU
+========================= */
+
+.thank-you {
+    display: none;
+    text-align: center;
+    background: #1a1a1a;
+    padding: 70px 30px;
+}
+
+.thank-you i {
+    font-size: 60px;
+    color: #efa07b;
+}
+
+.thank-you h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 40px;
+    margin: 20px 0 10px;
+}
+
+.thank-you p {
+    color: #aaa;
+    margin-bottom: 25px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #080808;
+    color: white;
+    padding: 40px 0 25px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-content h3 {
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+.footer-content h3 span {
+    color: #efa07b;
+}
+
+.footer-content p {
+    color: #777;
+    font-size: 13px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 12px;
+}
+
+.social-icons a {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #333;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    background: #efa07b;
+    border-color: #efa07b;
+}
+
+footer hr {
+    border-color: #222;
+    margin: 30px 0 20px;
+}
+
+.copyright {
+    text-align: center;
+    color: #555;
+    font-size: 12px;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 991px) {
+
+    .nav-link {
+        margin-left: 0;
+        padding: 10px 0 !important;
+    }
+
+    h2 {
+        font-size: 43px;
+    }
+
+    .about-image img {
+        height: 500px;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .section-padding {
+        padding: 70px 0;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+    .stats {
+        gap: 25px;
+    }
+
+    .portfolio-img {
+        height: 300px;
+    }
+
+    .contact-form {
+        padding: 25px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 25px;
+        text-align: center;
+    }
+
+}
